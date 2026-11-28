@@ -28,6 +28,20 @@ header p{opacity:.9;font-size:14px}
 .bossbar .bd{font-size:12px;color:var(--sub)}
 .boss{padding:7px 16px;background:#00b38a;color:#fff;border-radius:20px;text-decoration:none;font-size:13px;font-weight:600;transition:.15s}
 .boss:hover{background:#009975}
+.platbar{background:var(--card);padding:14px 18px;border-radius:12px;margin-bottom:16px;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.platbar .pt{font-size:14px;font-weight:600;color:var(--txt);margin-bottom:10px}
+.platrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.platrow .lbl{font-size:12px;color:var(--sub);min-width:44px}
+.plink{padding:6px 13px;border-radius:16px;text-decoration:none;font-size:12px;font-weight:600;border:1px solid var(--bd);transition:.15s}
+.plink:hover{transform:translateY(-1px);box-shadow:0 2px 6px rgba(0,0,0,.1)}
+.p-51job{color:#e60012;border-color:#ffd2d5;background:#fff5f5}
+.p-liepin{color:#089979;border-color:#b8e6d9;background:#f0fbf7}
+.p-lagou{color:#00b38a;border-color:#b8e6d9;background:#f0fbf7}
+.p-gov{color:#2b6cb0;border-color:#c6dcf5;background:#f0f7ff}
+.p-tyc{color:#4575e6;border-color:#c8d6f5;background:#f2f6ff}
+.p-qcc{color:#f5a623;border-color:#f8dfae;background:#fff9ee}
+.p-aqc{color:#2563eb;border-color:#c3d4f7;background:#f2f6ff}
+.bd{font-size:12px;color:var(--sub)}
 .count{color:var(--sub);font-size:13px;margin-left:auto}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05)}
 th,td{padding:12px 14px;text-align:left;font-size:13px;border-bottom:1px solid var(--bd);vertical-align:top}
@@ -76,7 +90,39 @@ tr:hover td{background:#f7fafc}
   <a class="boss" href="https://www.zhipin.com/web/geek/job?query=%E8%B4%A2%E5%8A%A1&city=101280100" target="_blank" rel="noopener">广州财务→</a>
   <a class="boss" href="https://www.zhipin.com/web/geek/job?query=%E8%B4%A2%E5%8A%A1&city=101280800" target="_blank" rel="noopener">佛山财务→</a>
   <a class="boss" href="https://www.zhipin.com/web/geek/job?query=%E8%B4%A2%E5%8A%A1&city=101280900" target="_blank" rel="noopener">肇庆财务→</a>
-  <span class="bd">BOSS 直聘反爬限制，无法自动采集；点上方按钮直达 BOSS 对应城市财务岗位搜索结果</span>
+  <span class="bd">BOSS 直聘有反爬，无法自动采集；点按钮直达对应城市财务岗位搜索结果</span>
+</div>
+<div class="platbar">
+  <div class="pt">更多招聘渠道（一键搜索财务岗）</div>
+  <div class="platrow">
+    <span class="lbl">前程无忧</span>
+    <a class="plink p-51job" href="https://we.51job.com/pc/search?keyword=%E8%B4%A2%E5%8A%A1&jobArea=030100" target="_blank" rel="noopener">广州</a>
+    <a class="plink p-51job" href="https://we.51job.com/pc/search?keyword=%E8%B4%A2%E5%8A%A1&jobArea=030200" target="_blank" rel="noopener">佛山</a>
+    <a class="plink p-51job" href="https://we.51job.com/pc/search?keyword=%E8%B4%A2%E5%8A%A1&jobArea=030900" target="_blank" rel="noopener">肇庆</a>
+  </div>
+  <div class="platrow">
+    <span class="lbl">猎聘</span>
+    <a class="plink p-liepin" href="https://www.liepin.com/zhaopin/?city=050090&key=%E8%B4%A2%E5%8A%A1" target="_blank" rel="noopener">广州</a>
+    <a class="plink p-liepin" href="https://www.liepin.com/zhaopin/?city=050140&key=%E8%B4%A2%E5%8A%A1" target="_blank" rel="noopener">佛山</a>
+    <a class="plink p-liepin" href="https://www.liepin.com/zhaopin/?city=050180&key=%E8%B4%A2%E5%8A%A1" target="_blank" rel="noopener">肇庆</a>
+  </div>
+  <div class="platrow">
+    <span class="lbl">拉勾</span>
+    <a class="plink p-lagou" href="https://www.lagou.com/jobs/list_%E8%B4%A2%E5%8A%A1?city=%E5%B9%BF%E5%B7%9E" target="_blank" rel="noopener">广州</a>
+    <a class="plink p-lagou" href="https://www.lagou.com/jobs/list_%E8%B4%A2%E5%8A%A1?city=%E4%BD%9B%E5%B1%B1" target="_blank" rel="noopener">佛山</a>
+    <a class="plink p-lagou" href="https://www.lagou.com/jobs/list_%E8%B4%A2%E5%8A%A1?city=%E8%82%87%E5%BA%86" target="_blank" rel="noopener">肇庆</a>
+  </div>
+  <div class="platrow">
+    <span class="lbl">官方</span>
+    <a class="plink p-gov" href="http://www.job.mohrss.gov.cn/cjobs/jobinfolist/listJobinfolistIndex" target="_blank" rel="noopener">中国公共招聘网（含联系人电话）</a>
+  </div>
+  <div class="platrow">
+    <span class="lbl">查公司电话</span>
+    <a class="plink p-tyc" href="https://www.tianyancha.com/search?key=%E5%B9%BF%E5%B7%9E%20%E8%B4%A2%E5%8A%A1" target="_blank" rel="noopener">天眼查</a>
+    <a class="plink p-qcc" href="https://www.qcc.com/web/search?key=%E5%B9%BF%E5%B7%9E%20%E8%B4%A2%E5%8A%A1" target="_blank" rel="noopener">企查查</a>
+    <a class="plink p-aqc" href="https://aiqicha.baidu.com/s?q=%E5%B9%BF%E5%B7%9E%20%E8%B4%A2%E5%8A%A1" target="_blank" rel="noopener">爱企查</a>
+  </div>
+  <div class="bd" style="margin-top:6px">招聘平台普遍不公开联系电话（须站内沟通）；想直接拿公司电话可用「查公司电话」或官方公共招聘网（部分岗位公开联系人手机号）。</div>
 </div>
 <table id="t">
 <thead><tr>
