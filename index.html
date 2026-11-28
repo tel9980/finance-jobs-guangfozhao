@@ -23,6 +23,11 @@ header p{opacity:.9;font-size:14px}
 .chip:hover{border-color:var(--pri)}.chip.on{background:var(--pri);color:#fff;border-color:var(--pri)}
 .dl{display:inline-block;padding:9px 18px;background:#38a169;color:#fff;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600}
 .dl:hover{background:#2f855a}
+.bossbar{background:var(--card);padding:14px 18px;border-radius:12px;margin-bottom:16px;box-shadow:0 1px 4px rgba(0,0,0,.05);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.bossbar .bt{font-size:14px;font-weight:600;color:#00a97f}
+.bossbar .bd{font-size:12px;color:var(--sub)}
+.boss{padding:7px 16px;background:#00b38a;color:#fff;border-radius:20px;text-decoration:none;font-size:13px;font-weight:600;transition:.15s}
+.boss:hover{background:#009975}
 .count{color:var(--sub);font-size:13px;margin-left:auto}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05)}
 th,td{padding:12px 14px;text-align:left;font-size:13px;border-bottom:1px solid var(--bd);vertical-align:top}
@@ -63,8 +68,15 @@ tr:hover td{background:#f7fafc}
   </div>
   <input class="search" id="q" placeholder="搜索职位 / 公司 / HR / 地点">
   <select id="sort"><option value="pub">按发布时间</option><option value="salary">按薪资高低</option></select>
-  <a class="dl" href="finance-jobs-20261128.xlsx" download>下载 Excel 表格</a>
+  <a class="dl" href="广佛肇财务招聘_20261128.xlsx" download>下载 Excel 表格</a>
   <span class="count" id="cnt"></span>
+</div>
+<div class="bossbar">
+  <span class="bt">BOSS 直聘快捷搜索</span>
+  <a class="boss" href="https://www.zhipin.com/web/geek/job?query=%E8%B4%A2%E5%8A%A1&city=101280100" target="_blank" rel="noopener">广州财务→</a>
+  <a class="boss" href="https://www.zhipin.com/web/geek/job?query=%E8%B4%A2%E5%8A%A1&city=101280800" target="_blank" rel="noopener">佛山财务→</a>
+  <a class="boss" href="https://www.zhipin.com/web/geek/job?query=%E8%B4%A2%E5%8A%A1&city=101280900" target="_blank" rel="noopener">肇庆财务→</a>
+  <span class="bd">BOSS 直聘反爬限制，无法自动采集；点上方按钮直达 BOSS 对应城市财务岗位搜索结果</span>
 </div>
 <table id="t">
 <thead><tr>
